@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ДАКАР — Каталог товаров</title>
+    <meta name="description" content="Каталог шин и дисков магазина ДАКАР. Летние и зимние шины, литые и кованые диски, аксессуары.">
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome для иконок -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">ДА<span>КАР</span></div>
+                <nav id="main-nav">
+                    <ul>
+                        <li><a href="index.html">Главная</a></li>
+                        <li><a href="catalog.html" class="active">Каталог</a></li>
+                        <li><a href="gallery.html">Галерея</a></li>
+                        <li><a href="contacts.html">Контакты</a></li>
+                    </ul>
+                </nav>
+                <div class="cart-icon" id="cart-icon">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count" id="cart-count">0</span>
+                </div>
+                <button class="mobile-menu-toggle" id="mobile-menu-toggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Основной контент -->
+    <main>
+        <!-- Заголовок каталога -->
+        <section class="section" style="background-color: var(--light-gray);">
+            <div class="container">
+                <div class="section-title">
+                    <h1>Каталог товаров</h1>
+                    <p>Широкий ассортимент качественных шин и дисков</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Фильтры -->
+        <section class="section">
+            <div class="container">
+                <div class="filters">
+                    <button class="filter-btn active" data-category="all">Все товары</button>
+                    <button class="filter-btn" data-category="summer">Летние шины</button>
+                    <button class="filter-btn" data-category="winter">Зимние шины</button>
+                    <button class="filter-btn" data-category="alloy">Литые диски</button>
+                    <button class="filter-btn" data-category="forged">Кованые диски</button>
+                    <button class="filter-btn" data-category="accessories">Аксессуары</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Товары -->
+        <section class="section">
+            <div class="container">
+                <div class="products-grid" id="products-grid">
+                    <!-- Летние шины -->
+                    <div class="product-card" data-category="summer">
+                        <div class="product-image">
+                            <img data-category="summer" data-index="0" alt="Летняя шина Michelin Pilot Sport 4" style="width: 100%; height: 200px; object-fit: cover; border-radius: 8px;">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-title">Michelin Pilot Sport 4</h3>
+                            <div class="product-specs">
+                                Размер: 205/55 R16<br>
+                                Сезонность: Лето<br>
+                                Тип: Спортивные<br>
+                                Индекс скорости: W (270 км/ч)
+                            </div>
+                            <div class="product-price">от 8 500 ₽</div>
+                            <button class="btn">В корзину</button>
+                        </div>
+                    </div>
+
+                    <div class="product-card" data-category="summer">
+                        <div class="product-image">
+                            <img data-category="summer" data-index="1" alt="Летняя шина Continental ContiSport" style="width: 100%; height: 200px; object-fit: cover; border-radius: 8px;">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-title">Continental ContiSport</h3>
+                            <div class="product-specs">
+                                Размер: 225/50 R17<br>
+                                Сезонность: Лето<br>
+                                Тип: Спортивные<br>
+                                Индекс скорости: Y (300 км/ч)
+                            </div>
+                            <div class="product-price">от 11 300 ₽</div>
+                            <button class="btn">В корзину</button>
+                        </div>
+                    </div>
+
+                    <div class="product-card" data-category="summer">
+                        <div class="product-image">
+                            <img data-category="summer" data-index="2" alt="Летняя шина Goodyear EfficientGrip" style="width: 100%; height: 200px; object-fit: cover; border-radius: 8px;">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-title">Goodyear EfficientGrip</h3>
+                            <div class="product-specs">
+                                Размер: 195/65 R15<br>
+                                Сезонность: Лето<br>
+                                Тип: Экономичные<br>
+                                Индекс скорости: H (210 км/ч)
+                            </div>
+                            <div class="product-price">от 6 800 ₽</div>
+                            <button class="btn">В корзину</button>
+                        </div>
+                    </div>
+
+                    <!-- Зимние шины -->
+                    <div class="product-card" data-category="winter">
+                        <div class="product-image">
+                            <img data-category="winter" data-index="0" alt="Зимняя шина Bridgestone Blizzak" style="width: 100%; height: 200px; object-fit: cover; border-radius: 8px;">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-title">Bridgestone Blizzak</h3>
+                            <div class="product-specs">
+                                Размер: 195/65 R15<br>
+                                Сезонность: Зима<br>
+                                Тип: Шипованные<br>
+                                Индекс скорости: T (190 км/ч)
+                            </div>
+                            <div class="product-price">от 7 200 ₽</div>
+                            <button class="btn">В корзину</button>
+                        </div>
+                    </div>
+
+                    <div class="product-card" data-category="winter">
+                        <div class="product-image">
+                            <img data-category="winter" data-index="1" alt="Зимняя шина Nokian Hakkapeliitta" style="width: 100%; height: 200px; object-fit: cover; border-radius: 8px;">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-title">Nokian Hakkapeliitta</h3>
+                            <div class="product-specs">
+                                Размер: 205/55 R16<br>
+                                Сезонность: Зима<br>
+                                Тип: Шипованные<br>
+                                Индекс скорости: T (190 км/ч)
+                            </div>
+                            <div class="product-price">от 9 100 ₽</div>
+                            <button class="btn">В корзину</button>
+                        </div>
+                    </div>
+
+                    <!-- Литые диски -->
+                    <div class="product-card" data-category="alloy">
+                        <div class="product-image">
+                            <img data-category="alloy" data-index="0" alt="Литые диски LegeArtis Z18" style="width: 100%; height: 200px; object-fit: cover; border-radius: 8px;">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-title">LegeArtis Z18</h3>
+                            <div class="product-specs">
+                                Размер: 16x6.5<br>
+                                Тип: Литые диски<br>
+                                Цвет: Серебристый<br>
+                                PCD: 5x114.3
+                            </div>
+                            <div class="product-price">от 12 800 ₽</div>
+                            <button class="btn">В корзину</button>
+                        </div>
+                    </div>
+
+                    <div class="product-card" data-category="alloy">
+                        <div class="product-image">
+                            <img data-category="alloy" data-index="1" alt="Литые диски K&K Монарх" style="width: 100%; height: 200px; object-fit: cover; border-radius: 8px;">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-title">K&K Монарх</h3>
+                            <div class="product-specs">
+                                Размер: 17x7.0<br>
+                                Тип: Литые диски<br>
+                                Цвет: Черный<br>
+                                PCD: 5x108
+                            </div>
+                            <div class="product-price">от 15 600 ₽</div>
+                            <button class="btn">В корзину</button>
+                        </div>
+                    </div>
+
+                    <div class="product-card" data-category="alloy">
+                        <div class="product-image">
+                            <img data-category="alloy" data-index="2" alt="Литые диски Alutec Titan" style="width: 100%; height: 200px; object-fit: cover; border-radius: 8px;">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-title">Alutec Titan</h3>
+                            <div class="product-specs">
+                                Размер: 18x8.0<br>
+                                Тип: Литые диски<br>
+                                Цвет: Матовый серый<br>
+                                PCD: 5x120
+                            </div>
+                            <div class="product-price">от 18 900 ₽</div>
+                            <button class="btn">В корзину</button>
+                        </div>
+                    </div>
+
+                    <!-- Кованые диски -->
+                    <div class="product-card" data-category="forged">
+                        <div class="product-image">
+                            <img data-category="forged" data-index="0" alt="Кованые диски Work Emotion" style="width: 100%; height: 200px; object-fit: cover; border-radius: 8px;">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-title">Work Emotion</h3>
+                            <div class="product-specs">
+                                Размер: 19x8.5<br>
+                                Тип: Кованые диски<br>
+                                Цвет: Титан<br>
+                                PCD: 5x112
+                            </div>
+                            <div class="product-price">от 45 000 ₽</div>
+                            <button class="btn">В корзину</button>
+                        </div>
+                    </div>
+
+                    <!-- Аксессуары -->
+                    <div class="product-card" data-category="accessories">
+                        <div class="product-image">
+                            <img data-category="accessories" data-index="0" alt="Набор ключей для шиномонтажа" style="width: 100%; height: 200px; object-fit: cover; border-radius: 8px;">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-title">Набор ключей для шиномонтажа</h3>
+                            <div class="product-specs">
+                                Тип: Съемник<br>
+                                Материал: Хром-ванадий<br>
+                                Комплектация: 4 ключа<br>
+                                Размеры: 17, 19, 21, 23
+                            </div>
+                            <div class="product-price">от 1 200 ₽</div>
+                            <button class="btn">В корзину</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Дополнительная информация -->
+        <section class="section" style="background-color: var(--light-gray);">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Нужна помощь в выборе?</h2>
+                </div>
+                <div style="text-align: center; max-width: 800px; margin: 0 auto;">
+                    <p style="font-size: 1.1rem; margin-bottom: 2rem;">
+                        Наши специалисты помогут подобрать идеальные шины и диски для вашего автомобиля
+                    </p>
+                    <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+                        <a href="contacts.html" class="btn">Получить консультацию</a>
+                        <a href="tel:+74951234567" class="btn btn-outline" style="color: var(--primary-color);">
+                            <i class="fas fa-phone"></i> Позвонить
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>ДАКАР</h3>
+                    <p>Качественные шины и диски для вашего автомобиля. Профессиональный сервис с 2013 года.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-vk"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-telegram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Контакты</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> г. Новочеркасск, ул. Автозаводская, д. 10</p>
+                    <p><i class="fas fa-phone"></i> +7 (495) 123-45-67</p>
+                    <p><i class="fas fa-envelope"></i> info@dakar-tires.ru</p>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Время работы</h3>
+                    <p>Пн-Пт: 9:00 - 20:00</p>
+                    <p>Сб-Вс: 10:00 - 18:00</p>
+                    <p>Без перерывов и выходных</p>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Услуги</h3>
+                    <p><a href="#">Продажа шин и дисков</a></p>
+                    <p><a href="#">Шиномонтаж</a></p>
+                    <p><a href="#">Сезонное хранение</a></p>
+                    <p><a href="#">Балансировка колес</a></p>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2025 Магазин "ДАКАР". Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ДАКАР — Галерея работ</title>
+    <meta name="description" content="Галерея работ магазина ДАКАР: шиномонтаж, установка дисков, склад, процесс работы.">
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome для иконок -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">ДА<span>КАР</span></div>
+                <nav id="main-nav">
+                    <ul>
+                        <li><a href="index.html">Главная</a></li>
+                        <li><a href="catalog.html">Каталог</a></li>
+                        <li><a href="gallery.html" class="active">Галерея</a></li>
+                        <li><a href="contacts.html">Контакты</a></li>
+                    </ul>
+                </nav>
+                <div class="cart-icon" id="cart-icon">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count" id="cart-count">0</span>
+                </div>
+                <button class="mobile-menu-toggle" id="mobile-menu-toggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Основной контент -->
+    <main>
+        <!-- Заголовок галереи -->
+        <section class="section" style="background-color: var(--light-gray);">
+            <div class="container">
+                <div class="section-title">
+                    <h1>Наши работы</h1>
+                    <p>Фотографии выполненных работ и процессов</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Галерея -->
+        <section class="section">
+            <div class="container">
+                <div class="gallery-grid">
+                    <!-- Изображение 1 -->
+                    <div class="gallery-item" data-index="0">
+                        <div data-gallery-index="0"></div>
+                    </div>
+
+                    <!-- Изображение 2 -->
+                    <div class="gallery-item" data-index="1">
+                        <div data-gallery-index="1"></div>
+                    </div>
+
+                    <!-- Изображение 3 -->
+                    <div class="gallery-item" data-index="2">
+                        <div data-gallery-index="2"></div>
+                    </div>
+
+                    <!-- Изображение 4 -->
+                    <div class="gallery-item" data-index="3">
+                        <div data-gallery-index="3"></div>
+                    </div>
+
+                    <!-- Изображение 5 -->
+                    <div class="gallery-item" data-index="4">
+                        <div data-gallery-index="4"></div>
+                    </div>
+
+                    <!-- Изображение 6 -->
+                    <div class="gallery-item" data-index="5">
+                        <div data-gallery-index="5"></div>
+                    </div>
+
+                    <!-- Изображение 7 -->
+                    <div class="gallery-item" data-index="6">
+                        <div data-gallery-index="6"></div>
+                    </div>
+
+                    <!-- Изображение 8 -->
+                    <div class="gallery-item" data-index="7">
+                        <div data-gallery-index="7"></div>
+                    </div>
+
+                    <!-- Изображение 9 -->
+                    <div class="gallery-item" data-index="8">
+                        <div data-gallery-index="8"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Информация о услугах -->
+        <section class="section" style="background-color: var(--light-gray);">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Наши услуги</h2>
+                </div>
+                <div class="advantages-grid">
+                    <div class="advantage-item">
+                        <div class="advantage-icon">
+                            <i class="fas fa-cog"></i>
+                        </div>
+                        <h3>Шиномонтаж</h3>
+                        <p>Профессиональная замена шин с использованием современного оборудования</p>
+                    </div>
+
+                    <div class="advantage-item">
+                        <div class="advantage-icon">
+                            <i class="fas fa-balance-scale"></i>
+                        </div>
+                        <h3>Балансировка</h3>
+                        <p>Точная балансировка колес для комфортной и безопасной езды</p>
+                    </div>
+
+                    <div class="advantage-item">
+                        <div class="advantage-icon">
+                            <i class="fas fa-handshake"></i>
+                        </div>
+                        <h3>Консультации</h3>
+                        <p>Помощь в выборе подходящих шин и дисков для вашего автомобиля</p>
+                    </div>
+
+                    <div class="advantage-item">
+                        <div class="advantage-icon">
+                            <i class="fas fa-warehouse"></i>
+                        </div>
+                        <h3>Хранение</h3>
+                        <p>Сезонное хранение шин в специально оборудованных помещениях</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Модальное окно -->
+    <div class="modal" id="image-modal">
+        <div class="modal-content">
+            <button class="modal-close" id="modal-close">
+                <i class="fas fa-times"></i>
+            </button>
+            <button class="modal-nav prev" id="modal-prev">
+                <i class="fas fa-chevron-left"></i>
+            </button>
+            <img class="modal-image" id="modal-image" src="" alt="">
+            <button class="modal-nav next" id="modal-next">
+                <i class="fas fa-chevron-right"></i>
+            </button>
+            <div class="modal-description" id="modal-description" style="position: absolute; bottom: -50px; left: 0; right: 0; text-align: center; color: white; background-color: rgba(0,0,0,0.7); padding: 10px; border-radius: 0 0 8px 8px;"></div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>ДАКАР</h3>
+                    <p>Качественные шины и диски для вашего автомобиля. Профессиональный сервис с 2013 года.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-vk"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-telegram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Контакты</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> г. Новочеркасск, ул. Автозаводская, д. 10</p>
+                    <p><i class="fas fa-phone"></i> +7 (495) 123-45-67</p>
+                    <p><i class="fas fa-envelope"></i> info@dakar-tires.ru</p>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Время работы</h3>
+                    <p>Пн-Пт: 9:00 - 20:00</p>
+                    <p>Сб-Вс: 10:00 - 18:00</p>
+                    <p>Без перерывов и выходных</p>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Услуги</h3>
+                    <p><a href="#">Продажа шин и дисков</a></p>
+                    <p><a href="#">Шиномонтаж</a></p>
+                    <p><a href="#">Сезонное хранение</a></p>
+                    <p><a href="#">Балансировка колес</a></p>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2025 Магазин "ДАКАР". Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

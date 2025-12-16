@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ДАКАР — Шины и диски | Главная</title>
+    <meta name="description" content="Магазин 'Дакар' — качественные шины, диски и аксессуары. Профессиональная консультация, монтаж и гарантия.">
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome для иконок -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">ДА<span>КАР</span></div>
+                <nav id="main-nav">
+                    <ul>
+                        <li><a href="index.html" class="active">Главная</a></li>
+                        <li><a href="catalog.html">Каталог</a></li>
+                        <li><a href="gallery.html">Галерея</a></li>
+                        <li><a href="contacts.html">Контакты</a></li>
+                    </ul>
+                </nav>
+                <div class="cart-icon" id="cart-icon">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count" id="cart-count">0</span>
+                </div>
+                <button class="mobile-menu-toggle" id="mobile-menu-toggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Основной контент -->
+    <main>
+        <!-- Hero секция -->
+        <section class="hero">
+            <div class="container">
+                <h1>ДАКАР — Шины и диски</h1>
+                <p>Надёжность на каждой дороге</p>
+                <a href="catalog.html" class="btn btn-outline">Посмотреть каталог</a>
+            </div>
+        </section>
+
+        <!-- О компании -->
+        <section class="section">
+            <div class="container">
+                <div class="section-title">
+                    <h2>О магазине ДАКАР</h2>
+                </div>
+                <div style="max-width: 800px; margin: 0 auto; text-align: center;">
+                    <p style="font-size: 1.1rem; margin-bottom: 2rem;">
+                        Магазин "Дакар" — ваш выбор качественных шин, дисков и аксессуаров. 
+                        Профессиональная консультация, монтаж и гарантия.
+                    </p>
+                    <p>
+                        Мы работаем уже более 10 лет, предлагая только проверенные бренды и обеспечивая 
+                        высокий уровень сервиса. Наша команда профессионалов поможет подобрать идеальные 
+                        шины и диски для вашего автомобиля, а также выполнит качественный монтаж.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Популярные товары -->
+        <section class="section">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Популярные товары</h2>
+                </div>
+                <div class="products-grid">
+                    <div class="product-card fade-in-up">
+                        <div class="product-image">
+                            <img data-category="summer" data-index="0" alt="Летняя шина Michelin Pilot Sport 4" style="width: 100%; height: 200px; object-fit: cover; border-radius: 8px;">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-title">Michelin Pilot Sport 4</h3>
+                            <div class="product-specs">
+                                Размер: 205/55 R16<br>
+                                Сезонность: Лето<br>
+                                Тип: Диагональные
+                            </div>
+                            <div class="product-price">от 8 500 ₽</div>
+                            <button class="btn">В корзину</button>
+                        </div>
+                    </div>
+
+                    <div class="product-card fade-in-up">
+                        <div class="product-image">
+                            <img data-category="winter" data-index="0" alt="Зимняя шина Bridgestone Blizzak" style="width: 100%; height: 200px; object-fit: cover; border-radius: 8px;">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-title">Bridgestone Blizzak</h3>
+                            <div class="product-specs">
+                                Размер: 195/65 R15<br>
+                                Сезонность: Зима<br>
+                                Тип: Радиальные
+                            </div>
+                            <div class="product-price">от 7 200 ₽</div>
+                            <button class="btn">В корзину</button>
+                        </div>
+                    </div>
+
+                    <div class="product-card fade-in-up">
+                        <div class="product-image">
+                            <img data-category="alloy" data-index="0" alt="Литые диски LegeArtis Z18" style="width: 100%; height: 200px; object-fit: cover; border-radius: 8px;">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-title">LegeArtis Z18</h3>
+                            <div class="product-specs">
+                                Размер: 16x6.5<br>
+                                Тип: Литые диски<br>
+                                Цвет: Серебристый
+                            </div>
+                            <div class="product-price">от 12 800 ₽</div>
+                            <button class="btn">В корзину</button>
+                        </div>
+                    </div>
+
+                    <div class="product-card fade-in-up">
+                        <div class="product-image">
+                            <img data-category="summer" data-index="1" alt="Летняя шина Continental ContiSport" style="width: 100%; height: 200px; object-fit: cover; border-radius: 8px;">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-title">Continental ContiSport</h3>
+                            <div class="product-specs">
+                                Размер: 225/50 R17<br>
+                                Сезонность: Лето<br>
+                                Тип: Спортивные
+                            </div>
+                            <div class="product-price">от 11 300 ₽</div>
+                            <button class="btn">В корзину</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="text-center">
+                    <a href="catalog.html" class="btn">Смотреть весь каталог</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Преимущества -->
+        <section class="section advantages">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Почему выбирают нас</h2>
+                </div>
+                <div class="advantages-grid">
+                    <div class="advantage-item fade-in-up">
+                        <div class="advantage-icon">
+                            <i class="fas fa-boxes"></i>
+                        </div>
+                        <h3>Широкий ассортимент</h3>
+                        <p>Более 5000 позиций шин и дисков от ведущих мировых производителей</p>
+                    </div>
+
+                    <div class="advantage-item fade-in-up">
+                        <div class="advantage-icon">
+                            <i class="fas fa-certificate"></i>
+                        </div>
+                        <h3>Гарантия качества</h3>
+                        <p>Только сертифицированная продукция с официальной гарантией производителей</p>
+                    </div>
+
+                    <div class="advantage-item fade-in-up">
+                        <div class="advantage-icon">
+                            <i class="fas fa-tools"></i>
+                        </div>
+                        <h3>Профессиональный монтаж</h3>
+                        <p>Опытные мастера выполнят установку быстро и качественно</p>
+                    </div>
+
+                    <div class="advantage-item fade-in-up">
+                        <div class="advantage-icon">
+                            <i class="fas fa-snowflake"></i>
+                        </div>
+                        <h3>Сезонное хранение</h3>
+                        <p>Безопасное хранение шин в межсезонье с соблюдением всех требований</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Call-to-Action -->
+        <section class="section" style="background-color: var(--primary-color); color: var(--white);">
+            <div class="container text-center">
+                <h2 style="color: var(--white); margin-bottom: 1rem;">Готовы подобрать идеальные шины?</h2>
+                <p style="font-size: 1.1rem; margin-bottom: 2rem; color: rgba(255,255,255,0.9);">
+                    Получите бесплатную консультацию от наших специалистов
+                </p>
+                <a href="contacts.html" class="btn" style="background-color: var(--secondary-color);">
+                    Связаться с нами
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>ДАКАР</h3>
+                    <p>Качественные шины и диски для вашего автомобиля. Профессиональный сервис с 2013 года.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-vk"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-telegram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Контакты</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> г. Новочеркасск, ул. Автозаводская, д. 10</p>
+                    <p><i class="fas fa-phone"></i> +7 (495) 123-45-67</p>
+                    <p><i class="fas fa-envelope"></i> info@dakar-tires.ru</p>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Время работы</h3>
+                    <p>Пн-Пт: 9:00 - 20:00</p>
+                    <p>Сб-Вс: 10:00 - 18:00</p>
+                    <p>Без перерывов и выходных</p>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Услуги</h3>
+                    <p><a href="#">Продажа шин и дисков</a></p>
+                    <p><a href="#">Шиномонтаж</a></p>
+                    <p><a href="#">Сезонное хранение</a></p>
+                    <p><a href="#">Балансировка колес</a></p>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2025 Магазин "ДАКАР". Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
